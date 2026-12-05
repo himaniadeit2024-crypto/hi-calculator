@@ -1,1 +1,1 @@
-# calculator-app
+# hi_calculator
